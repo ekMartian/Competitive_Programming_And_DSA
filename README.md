@@ -14,11 +14,10 @@ By [Arnav Kulshreshtha](https://ekmartian.tech) (ekMartian).
 | [`contests(live)/codeforces`](<contests(live)/codeforces>) | Solutions written during live Codeforces rounds, one folder per round (Div. 1+2, Div. 2, Div. 3). |
 | [`virtualia`](virtualia) | Virtual contests: past Codeforces rounds (Div. 2, Div. 3, Educational, Div. 1+2, April Fools) solved under contest conditions, one folder per round. |
 | [`tle_sheet`](tle_sheet) | Problems from a rating-wise practice sheet, grouped by Codeforces problem rating (900 to 1300). |
-| [`learning`](learning) | Topic-wise practice while learning a technique: two pointers, sets and maps, dynamic programming, graphs. |
+| [`learning`](learning) | Topic-wise practice while learning a technique: two pointers, prefix sums, sets and maps, dynamic programming, graphs. |
 | [`CSES`](CSES) | The [CSES Problem Set](https://cses.fi/problemset/), by section: introductory problems, sorting and searching, dynamic programming, string algorithms. |
 | [`leetcode`](leetcode) | LeetCode solutions, named by problem number and title. |
 | [`loose_stuff`](loose_stuff) | Everything else: single problems (mostly Codeforces), early practice and repeat attempts. |
-| [`initializations`](initializations) | Starter files. |
 
 ## How files are organised
 
